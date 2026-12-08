@@ -6,3 +6,4 @@
 {"id": "J0006", "task": "social.reel", "agent": "na7la-content-team", "subject": "تاست ريل: 65/50 للبوصلة (بلا وجه)", "flow": null, "status": "done", "opened": "2026-11-25", "closed": "2026-11-25", "output": "content-studio/reels/boussoula-6550-test (18.6 s)"}
 {"id": "J0007", "task": "team.lessons", "agent": "team-manager", "subject": "حصاد جلسات الحاسوب: السكيلات، الفيديوهات، الأخطاء", "flow": null, "status": "open", "opened": "2026-12-08", "closed": null, "output": null}
 {"id": "J0008", "task": "video.script", "agent": "edprod-writer", "subject": "موشن: كيفاش تبنات ECOM MANITA (سوق الانتقالات)", "flow": null, "status": "open", "opened": "2026-12-08", "closed": null, "output": null}
+{"id": "J0009", "task": "video.render-motion", "agent": "edprod-motion", "subject": "موشن ورك فلو ECOM MANITA (3 أجزاء)", "flow": null, "status": "open", "opened": "2026-12-08", "closed": null, "output": null}

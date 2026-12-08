@@ -269,3 +269,4 @@ _محتوى الدورة ecommanita وتركيب الدروس من التسجي�
 - `J0003` 2026-11-11 · `video.render-motion` → `edprod-motion` · موشن الكلاش 65 50
 - `J0007` 2026-12-08 · `team.lessons` → `team-manager` · حصاد جلسات الحاسوب: السكيلات، الفيديوهات، الأخطاء
 - `J0008` 2026-12-08 · `video.script` → `edprod-writer` · موشن: كيفاش تبنات ECOM MANITA (سوق الانتقالات)
+- `J0009` 2026-12-08 · `video.render-motion` → `edprod-motion` · موشن ورك فلو ECOM MANITA (3 أجزاء)
