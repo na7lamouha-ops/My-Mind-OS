@@ -7,3 +7,4 @@
 {"id": "J0007", "task": "team.lessons", "agent": "team-manager", "subject": "حصاد جلسات الحاسوب: السكيلات، الفيديوهات، الأخطاء", "flow": null, "status": "open", "opened": "2026-12-08", "closed": null, "output": null}
 {"id": "J0008", "task": "video.script", "agent": "edprod-writer", "subject": "موشن: كيفاش تبنات ECOM MANITA (سوق الانتقالات)", "flow": null, "status": "open", "opened": "2026-12-08", "closed": null, "output": null}
 {"id": "J0009", "task": "video.render-motion", "agent": "edprod-motion", "subject": "موشن ورك فلو ECOM MANITA (3 أجزاء)", "flow": null, "status": "open", "opened": "2026-12-08", "closed": null, "output": null}
+{"id": "J0010", "task": "video.hook-copy", "agent": "edprod-writer", "subject": "إعادة كتابة مقدمة فيديو تسيير (ERP، المعيار، القرار)", "flow": null, "status": "open", "opened": "2026-12-11", "closed": null, "output": null}
