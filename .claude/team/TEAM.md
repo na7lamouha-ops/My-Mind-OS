@@ -71,7 +71,7 @@ _يستقبل طلب المالك، يوجّهو للمولى، يشغّل ال�
 
 | الوكيل | الدور | يملك | يعطي خدمتو لـ | ما يديرش (مولاها) | تزاد · علاش |
 |---|---|---|---|---|---|
-| `team-manager` | مسؤول السجل والتوظيف | `team.registry`, `team.hire`, `team.lessons` | — | — | 2026-11-11 · باش ما يكونوش جوج وكلاء يديرو نفس المهمة |
+| `team-manager` | مسؤول السجل والتوظيف | `team.registry`, `team.hire`, `team.lessons`, `team.criteria` | — | — | 2026-11-11 · باش ما يكونوش جوج وكلاء يديرو نفس المهمة |
 
 ## النمو — القائد: `cod-strategist`
 
@@ -249,6 +249,7 @@ _محتوى الدورة ecommanita وتركيب الدروس من التسجي�
 | `store.landing-page` | `store-builder` |
 | `store.orders` | `tassyir-ops` |
 | `store.products-stock` | `tassyir-ops` |
+| `team.criteria` | `team-manager` |
 | `team.hire` | `team-manager` |
 | `team.lessons` | `team-manager` |
 | `team.registry` | `team-manager` |

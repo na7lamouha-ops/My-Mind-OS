@@ -45,7 +45,7 @@ agents:
   team-manager:
     dept: hq
     role: "مسؤول السجل والتوظيف"
-    owns: [team.registry, team.hire, team.lessons]
+    owns: [team.registry, team.hire, team.lessons, team.criteria]
     never: {}
     feeds: []
     added: 2026-11-11
