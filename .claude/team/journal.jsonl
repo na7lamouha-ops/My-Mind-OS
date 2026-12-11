@@ -8,4 +8,4 @@
 {"id": "J0008", "task": "video.script", "agent": "edprod-writer", "subject": "موشن: كيفاش تبنات ECOM MANITA (سوق الانتقالات)", "flow": null, "status": "open", "opened": "2026-12-08", "closed": null, "output": null}
 {"id": "J0009", "task": "video.render-motion", "agent": "edprod-motion", "subject": "موشن ورك فلو ECOM MANITA (3 أجزاء)", "flow": null, "status": "open", "opened": "2026-12-08", "closed": null, "output": null}
 {"id": "J0010", "task": "video.hook-copy", "agent": "edprod-writer", "subject": "إعادة كتابة مقدمة فيديو تسيير (ERP، المعيار، القرار)", "flow": null, "status": "open", "opened": "2026-12-11", "closed": null, "output": null}
-{"id": "J0011", "task": "team.criteria", "agent": "team-manager", "subject": "سجل المعايير: شجرة من «تربح ولا تخسر»", "flow": null, "status": "open", "opened": "2026-12-11", "closed": null, "output": null}
+{"id": "J0011", "task": "team.criteria", "agent": "team-manager", "subject": "سجل المعايير: شجرة من «تربح ولا تخسر»", "flow": null, "status": "done", "opened": "2026-12-11", "closed": "2026-12-11", "output": ".claude/criteria (35 criteria, 9 conflicts)"}
